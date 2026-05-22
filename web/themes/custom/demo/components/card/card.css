@@ -1,0 +1,9 @@
+.custom-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+}

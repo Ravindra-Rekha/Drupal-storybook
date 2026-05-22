@@ -1,0 +1,16 @@
+[23:23:51.760] [INFO] [36mInitializing Storybook[39m
+[23:23:52.233] [DEBUG] Getting package.json info for C:\xampp\htdocs\storybook-xampp\package.json...
+[23:23:52.233] [DEBUG] Getting CLI versions from NPM for storybook...
+[23:23:52.233] [DEBUG] Executing command: npm info storybook version
+[23:23:53.622] [INFO] Adding Storybook version 10.2.19 to your project
+[23:23:53.624] [INFO] Installing Storybook for user specified project type: html
+[23:23:57.564] [PROMPT] We were not able to detect the right builder for your project. Please select one: {"choice":"webpack5"}
+[23:23:57.566] [ERROR] [38;2;241;97;97mError: Could not find framework for renderer: html and builder: webpack5[39m
+    at FrameworkDetectionService.detectFramework (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/chunk-A2TV2F7M.js:907:11)
+    at FrameworkDetectionCommand.execute (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/chunk-A2TV2F7M.js:939:204)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async doInitiate (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/chunk-A2TV2F7M.js:2830:234)
+    at async file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/chunk-A2TV2F7M.js:2882:20
+    at async withTelemetry (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/storybook/dist/_node-chunks/chunk-FJZ625UU.js:218:12)
+    at async initiate (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/chunk-A2TV2F7M.js:2875:24)
+    at async _Command.<anonymous> (file:///C:/Users/RAVINDRA/AppData/Local/npm-cache/_npx/0ca1b7128fc3b03f/node_modules/create-storybook/dist/_node-chunks/run-BFBO7QC3.js:2684:144)

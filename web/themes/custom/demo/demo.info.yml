@@ -1,0 +1,14 @@
+name: Demo
+type: theme
+description: Drupal 10 SDC Demo Theme
+core_version_requirement: ^10
+
+base theme: bootstrap5
+
+libraries:
+  - demo/global
+
+regions:
+  header: Header
+  content: Content
+  footer: Footer

@@ -1,0 +1,22 @@
+{
+  "name": "storybook-xampp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "@storybook/html": "^8.6.18",
+    "@storybook/html-webpack5": "^8.6.14",
+    "twig": "^2.0.0",
+    "twig-loader": "^0.5.5",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.0"
+  },
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

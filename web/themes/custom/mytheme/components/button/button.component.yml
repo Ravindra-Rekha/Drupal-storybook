@@ -1,0 +1,6 @@
+name: Button
+props:
+  text:
+    type: string
+  url:
+    type: string

@@ -1,0 +1,5 @@
+name: Custom API
+type: module
+description: Custom REST API for articles
+core_version_requirement: ^10
+package: Custom

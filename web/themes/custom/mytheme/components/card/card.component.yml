@@ -1,0 +1,19 @@
+name: Card
+description: Reusable card component
+
+props:
+  title:
+    type: string
+    label: Title
+
+  description:
+    type: string
+    label: Description
+
+  image:
+    type: string
+    label: Image URL
+
+  url:
+    type: string
+    label: Link URL

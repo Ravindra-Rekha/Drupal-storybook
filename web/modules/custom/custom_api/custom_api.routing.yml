@@ -1,0 +1,17 @@
+custom_api.articles:
+  path: '/api/articles'
+  defaults:
+    _controller: '\Drupal\custom_api\Controller\ArticleController::getArticles'
+    _title: 'Articles API'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'
+
+custom_api.employees:
+  path: '/api/employees'
+  defaults:
+    _controller: '\Drupal\custom_api\Controller\ExternalApiController::getEmployees'
+    _title: 'Employees API'
+  methods: [GET]
+  requirements:
+    _permission: 'access content'

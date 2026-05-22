@@ -1,0 +1,15 @@
+{% include 'demo:card' with {
+
+  title: paragraph.field_title.value,
+
+  description: paragraph.field_description.value,
+
+  image: file_url(
+    paragraph.field_image.entity.field_media_image.entity.fileuri
+  ),
+
+  button_text: paragraph.field_button_text.value,
+
+  button_url: paragraph.field_button_url.uri
+
+} %}

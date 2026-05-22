@@ -1,0 +1,44 @@
+<div class="layout-container">
+
+  {% if page.header %}
+    <header role="banner">
+      {{ page.header }}
+    </header>
+  {% endif %}
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>
+
+    <div class="layout-content">
+      {{ page.content }}
+
+      <section aria-label="Storybook components">
+        <h2>Button Component</h2>
+
+        {% include '@mytheme/components/button/button.twig' with {
+          text: 'Click Me',
+          url: '#'
+        } %}
+
+        <hr>
+
+        <h2>Card Component</h2>
+
+        {% include '@mytheme/components/card/card.twig' with {
+          title: 'Drupal Storybook Card',
+          description: 'This card component is rendered inside Drupal.',
+          image: 'https://via.placeholder.com/320x180',
+          url: '#'
+        } %}
+      </section>
+    </div>
+
+  </main>
+
+  {% if page.footer %}
+    <footer role="contentinfo">
+      {{ page.footer }}
+    </footer>
+  {% endif %}
+
+</div>
